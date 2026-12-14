@@ -991,24 +991,24 @@
   {
     "fecha": "2026-12-14",
     "temp_media": 23.2,
-    "temp_max": 25.2,
-    "hora_max": "12:30",
+    "temp_max": 25.6,
+    "hora_max": "12:45",
     "temp_min": 22.1,
     "hora_min": "06:45",
-    "hum_media": 91.3,
+    "hum_media": 91.2,
     "hum_max": 93.6,
-    "hum_min": 85.8,
-    "presion_med": 1005.3,
+    "hum_min": 84.7,
+    "presion_med": 1005.4,
     "lluvia_mm": 1.5,
     "lluvia_max_intensidad": 4.6,
     "rad_solar_max": 758,
     "et_mm": 0.76,
-    "viento_med": 8.9,
+    "viento_med": 9.0,
     "rafaga_max": 29.0,
     "hora_rafaga": "09:45",
     "dir_dom": "S",
     "grados_calor": 0.0,
-    "grados_frio": 2.6,
-    "registros": 51
+    "grados_frio": 2.7,
+    "registros": 52
   }
 ]
