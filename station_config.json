@@ -1,0 +1,16 @@
+{
+  "folder": "don_bruno",
+  "station_id": 157630,
+  "station_uuid": "30bf3a55-588e-4025-93a5-c54d95f9b565",
+  "name": "Don Bruno",
+  "short_name": "GL06 Don Bruno",
+  "city": "Anta",
+  "province": "Salta",
+  "location_label": "Lote 5 de Weisburg, Anta, Salta",
+  "latitude": -25.23216,
+  "longitude": -63.32219,
+  "elevation_m": 275,
+  "model": "Davis Vantage Pro2 (WeatherLink Live)",
+  "gateway_type": "WeatherLink Live",
+  "weatherlink_url": "https://www.weatherlink.com/browse/30bf3a55-588e-4025-93a5-c54d95f9b565"
+}
