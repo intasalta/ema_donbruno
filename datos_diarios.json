@@ -1079,5 +1079,28 @@
     "grados_calor": 0.0,
     "grados_frio": 12.0,
     "registros": 97
+  },
+  {
+    "fecha": "2026-12-18",
+    "temp_media": 29.4,
+    "temp_max": 29.4,
+    "hora_max": "00:00",
+    "temp_min": 29.4,
+    "hora_min": "00:00",
+    "hum_media": 62.0,
+    "hum_max": 62.0,
+    "hum_min": 62.0,
+    "presion_med": 1003.1,
+    "lluvia_mm": 0.0,
+    "lluvia_max_intensidad": 0.0,
+    "rad_solar_max": 0.0,
+    "et_mm": 0.0,
+    "viento_med": 4.8,
+    "rafaga_max": 12.9,
+    "hora_rafaga": "00:00",
+    "dir_dom": "N",
+    "grados_calor": 0.0,
+    "grados_frio": 0.2,
+    "registros": 1
   }
 ]
