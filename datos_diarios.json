@@ -1186,13 +1186,13 @@
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 1014,
-    "et_mm": 8.74,
+    "et_mm": 8.84,
     "viento_med": 10.6,
     "rafaga_max": 56.3,
     "hora_rafaga": "15:15",
-    "dir_dom": "N",
+    "dir_dom": "NNE",
     "grados_calor": 0.0,
-    "grados_frio": 17.3,
-    "registros": 89
+    "grados_frio": 17.5,
+    "registros": 90
   }
 ]
