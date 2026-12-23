@@ -1182,17 +1182,17 @@
     "hum_media": 44.0,
     "hum_max": 62.5,
     "hum_min": 22.7,
-    "presion_med": 1000.9,
+    "presion_med": 1001.0,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 1014,
     "et_mm": 8.92,
-    "viento_med": 10.5,
+    "viento_med": 10.4,
     "rafaga_max": 56.3,
     "hora_rafaga": "15:15",
     "dir_dom": "NNE",
     "grados_calor": 0.0,
-    "grados_frio": 18.2,
-    "registros": 94
+    "grados_frio": 18.4,
+    "registros": 95
   }
 ]
