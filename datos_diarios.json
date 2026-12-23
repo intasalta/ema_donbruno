@@ -1205,17 +1205,17 @@
     "hum_media": 52.1,
     "hum_max": 58.3,
     "hum_min": 44.7,
-    "presion_med": 1000.7,
+    "presion_med": 1000.6,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 679,
+    "rad_solar_max": 733,
     "et_mm": 1.57,
     "viento_med": 12.1,
     "rafaga_max": 41.8,
     "hora_rafaga": "08:45",
     "dir_dom": "NNE",
     "grados_calor": 0.0,
-    "grados_frio": 6.6,
-    "registros": 43
+    "grados_frio": 6.8,
+    "registros": 44
   }
 ]
