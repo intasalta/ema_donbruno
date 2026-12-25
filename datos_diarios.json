@@ -1244,11 +1244,11 @@
   {
     "fecha": "2026-12-25",
     "temp_media": 32.5,
-    "temp_max": 36.6,
-    "hora_max": "11:00",
+    "temp_max": 36.8,
+    "hora_max": "11:15",
     "temp_min": 28.3,
     "hora_min": "07:00",
-    "hum_media": 60.9,
+    "hum_media": 60.6,
     "hum_max": 76.8,
     "hum_min": 41.7,
     "presion_med": 1002.1,
@@ -1261,7 +1261,7 @@
     "hora_rafaga": "10:00",
     "dir_dom": "N",
     "grados_calor": 0.0,
-    "grados_frio": 7.0,
-    "registros": 46
+    "grados_frio": 7.2,
+    "registros": 47
   }
 ]
