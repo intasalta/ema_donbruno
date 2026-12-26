@@ -1274,17 +1274,17 @@
     "hum_media": 46.1,
     "hum_max": 54.7,
     "hum_min": 37.8,
-    "presion_med": 999.1,
+    "presion_med": 999.3,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 221,
+    "rad_solar_max": 264,
     "et_mm": 0.61,
     "viento_med": 6.2,
     "rafaga_max": 27.4,
     "hora_rafaga": "02:45",
     "dir_dom": "NNE",
     "grados_calor": 0.0,
-    "grados_frio": 6.1,
-    "registros": 36
+    "grados_frio": 6.2,
+    "registros": 37
   }
 ]
