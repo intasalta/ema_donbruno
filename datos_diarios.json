@@ -1271,10 +1271,10 @@
     "hora_max": "00:00",
     "temp_min": 31.0,
     "hora_min": "07:00",
-    "hum_media": 46.2,
+    "hum_media": 46.4,
     "hum_max": 54.7,
     "hum_min": 37.8,
-    "presion_med": 999.4,
+    "presion_med": 999.5,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 264,
@@ -1284,7 +1284,7 @@
     "hora_rafaga": "02:45",
     "dir_dom": "NNE",
     "grados_calor": 0.0,
-    "grados_frio": 6.4,
-    "registros": 38
+    "grados_frio": 6.6,
+    "registros": 39
   }
 ]
