@@ -1292,22 +1292,22 @@
     "temp_media": 20.9,
     "temp_max": 21.2,
     "hora_max": "02:15",
-    "temp_min": 20.7,
-    "hora_min": "03:15",
+    "temp_min": 20.6,
+    "hora_min": "03:30",
     "hum_media": 90.1,
     "hum_max": 91.8,
     "hum_min": 87.8,
-    "presion_med": 1016.2,
+    "presion_med": 1016.1,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 0.0,
     "et_mm": 0.0,
-    "viento_med": 2.0,
+    "viento_med": 2.1,
     "rafaga_max": 9.7,
     "hora_rafaga": "02:45",
     "dir_dom": "SSW",
     "grados_calor": 0.0,
     "grados_frio": 0.4,
-    "registros": 14
+    "registros": 15
   }
 ]
