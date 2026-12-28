@@ -1294,7 +1294,7 @@
     "hora_max": "12:30",
     "temp_min": 19.8,
     "hora_min": "05:00",
-    "hum_media": 69.0,
+    "hum_media": 69.1,
     "hum_max": 92.1,
     "hum_min": 40.4,
     "presion_med": 1015.4,
@@ -1302,12 +1302,12 @@
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 1071,
     "et_mm": 4.19,
-    "viento_med": 3.8,
+    "viento_med": 3.7,
     "rafaga_max": 22.5,
     "hora_rafaga": "12:00",
     "dir_dom": "S",
     "grados_calor": 0.0,
-    "grados_frio": 5.9,
-    "registros": 92
+    "grados_frio": 6.0,
+    "registros": 93
   }
 ]
