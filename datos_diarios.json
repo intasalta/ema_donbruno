@@ -1335,13 +1335,13 @@
   },
   {
     "fecha": "2026-12-29",
-    "temp_media": 26.0,
+    "temp_media": 25.9,
     "temp_max": 26.9,
     "hora_max": "00:15",
     "temp_min": 24.7,
     "hora_min": "06:15",
-    "hum_media": 80.4,
-    "hum_max": 84.4,
+    "hum_media": 80.5,
+    "hum_max": 85,
     "hum_min": 76.3,
     "presion_med": 1006.5,
     "lluvia_mm": 0.0,
@@ -1354,6 +1354,6 @@
     "dir_dom": "NE",
     "grados_calor": 0.0,
     "grados_frio": 2.2,
-    "registros": 26
+    "registros": 27
   }
 ]
