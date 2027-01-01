@@ -1393,13 +1393,13 @@
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 1297,
-    "et_mm": 5.87,
+    "et_mm": 5.92,
     "viento_med": 5.4,
     "rafaga_max": 27.4,
     "hora_rafaga": "17:45",
     "dir_dom": "SSE",
     "grados_calor": 0.0,
-    "grados_frio": 7.1,
-    "registros": 89
+    "grados_frio": 7.2,
+    "registros": 90
   }
 ]
