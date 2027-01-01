@@ -1412,17 +1412,17 @@
     "hum_media": 80.9,
     "hum_max": 90.4,
     "hum_min": 65.4,
-    "presion_med": 1016.7,
+    "presion_med": 1016.8,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 350,
-    "et_mm": 0.08,
-    "viento_med": 2.5,
-    "rafaga_max": 14.5,
-    "hora_rafaga": "01:00",
+    "rad_solar_max": 380,
+    "et_mm": 0.23,
+    "viento_med": 2.6,
+    "rafaga_max": 16.1,
+    "hora_rafaga": "09:00",
     "dir_dom": "NE",
     "grados_calor": 0.0,
     "grados_frio": 1.4,
-    "registros": 37
+    "registros": 38
   }
 ]
