@@ -1409,7 +1409,7 @@
     "hora_max": "18:00",
     "temp_min": 19.3,
     "hora_min": "06:30",
-    "hum_media": 61.5,
+    "hum_media": 61.4,
     "hum_max": 90.4,
     "hum_min": 32.8,
     "presion_med": 1015.6,
@@ -1417,12 +1417,12 @@
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 1086,
     "et_mm": 6.65,
-    "viento_med": 4.4,
+    "viento_med": 4.3,
     "rafaga_max": 24.1,
     "hora_rafaga": "10:15",
     "dir_dom": "ENE",
     "grados_calor": 0.0,
-    "grados_frio": 8.5,
-    "registros": 90
+    "grados_frio": 8.6,
+    "registros": 91
   }
 ]
